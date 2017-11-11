@@ -31,3 +31,12 @@
 **正**
 
     7.4.2 いよいよFactorization Machineで学習する
+
+
+**誤**
+
+    from sklearn.feature_selection import train_test_split
+
+**正**
+
+    from sklearn.model_selection import train_test_split
