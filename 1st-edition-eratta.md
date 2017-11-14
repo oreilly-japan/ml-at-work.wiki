@@ -10,7 +10,7 @@
 
 **正**
 
-    7.4.2 いよいよFactorization Machineで学習する
+    7.4.2 いよいよFactorization Machinesで学習する
 
 ## 7.2.5　アイテム間型協調フィルタリング p121
 
@@ -88,7 +88,7 @@
 
 **正**
 
-    図7-1 Factorization Machineのイメージ
+    図7-1 Factorization Machinesのイメージ
 
 ## 7章 p.132
 
@@ -98,7 +98,7 @@
 
 **正**
 
-    7.4.2 いよいよFactorization Machineで学習する
+    7.4.2 いよいよFactorization Machinesで学習する
 
 
 **誤**
