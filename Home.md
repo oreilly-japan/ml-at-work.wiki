@@ -2,4 +2,4 @@
 
 このWikiは書籍『仕事ではじめる機械学習』のサポート用のWikiです。書籍の正誤表などをまとめる予定です。
 
-* [第1刷の正誤表](1st-edition-eratta)
+* [Ebook版第1刷の正誤表](1st-edition-eratta)
