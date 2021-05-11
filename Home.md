@@ -4,3 +4,4 @@
 
 * [Ebook版第1刷の正誤表](ebook-1st-edition-eratta)
 * [初版第1～4刷の正誤表](1st-4th-edition-errata)
+* [第2版1刷の正誤表](2nd-edition-revision1-eratta)
