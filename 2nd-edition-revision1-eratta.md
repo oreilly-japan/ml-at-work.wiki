@@ -22,6 +22,18 @@
 
     アルゴリズムのパラメータが…
 
+## p81
+
+P.81 
+
+**誤**
+
+    真陽性率（TPR、True Positive Rate）と縦軸、偽陽性率（FPR、False Positive Rate）を横軸にプロットしたのがROC曲線です。
+
+**正**
+
+    真陽性率（TPR、True Positive Rate）を縦軸、偽陽性率（FPR、False Positive Rate）を横軸にプロットしたのがROC曲線です。
+
 ## p134 7行目
 
 **誤**
